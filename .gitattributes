@@ -1,0 +1,53 @@
+# Git attributes for Soil Nutrient Tester project
+
+# Auto-detect text files and normalize line endings
+* text=auto
+
+# Force line endings for specific file types
+*.md   text
+*.ino  text
+*.cpp  text
+*.h    text
+*.ini  text
+*.txt  text
+
+# Binary files - do not normalize
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.ico  binary
+*.bin  binary
+*.hex  binary
+
+# Ensure consistent line endings
+# Use LF for cross-platform compatibility
+*.md   eol=lf
+*.ino  eol=lf
+*.cpp  eol=lf
+*.h    eol=lf
+*.ini  eol=lf
+
+# GitHub language statistics
+*.md   linguist-detectable=true
+*.ino  linguist-detectable=true
+*.cpp  linguist-detectable=true
+
+# Documentation files
+docs/** linguist-documentation=true
+
+# Exclude build artifacts from language stats
+build/** linguist-generated=true
+.pio/** linguist-generated=true
+
+# Project metadata
+README.md linguist-vendored=false
+LICENSE   linguist-vendored=false
+
+---
+
+# Soil Nutrient Tester Project
+# Author: Francis Masanja
+# Email: masanjafrancis5@gmail.com
+# Username: francis-masanja
+
